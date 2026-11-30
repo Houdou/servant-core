@@ -1,8 +1,8 @@
 {
   "name": "servant-core",
   "version": "0.1.0",
-  "private": true,
   "description": "A resident Slack inbox and outbox for coding agents: Socket Mode intake, a local socket and an MCP server to read threads and post replies",
+  "license": "AGPL-3.0-only",
   "type": "module",
   "bin": {
     "servant-core": "src/cli.ts"

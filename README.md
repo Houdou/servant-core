@@ -178,3 +178,7 @@ On start and after every reconnect the daemon catches up from its last sync poin
 npm run typecheck
 npm test
 ```
+
+## License
+
+[AGPL-3.0](./LICENSE). Programs that only talk to servant-core over its socket, CLI or MCP server are separate works; a modified servant-core, distributed or offered as a network service, is shared under the same license.
